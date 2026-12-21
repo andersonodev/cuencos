@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { LogIn } from 'lucide-react';
-import Container from './ui/Container';
+import Container from './ui/container';
 import '../styles/navbar.css';
 import MobileTopBarGuest from './MobileTopBarGuest';
 import MobileBottomMenuGuest from './MobileBottomMenuGuest';

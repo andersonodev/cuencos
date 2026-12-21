@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { LogOut } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import GuestNavbar from './GuestNavbar';
-import Container from './ui/Container';
+import Container from './ui/container';
 import '../styles/navbar.css';
 import RoleSwitcher from './RoleSwitcher';
 import MobileBottomMenu from './MobileBottomMenu';
